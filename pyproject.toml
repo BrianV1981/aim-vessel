@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aim-vessel"
+version = "0.1.0"
+description = "J.O.S.H.U.A. Vessel — Autopilot, harness-agnostic agent runtime with automatic 300k/500k Baton-Relay, auto memory-wiki, and Two-Tier safety guardrails."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Brian Vasquez" }]
+keywords = ["ai-agents", "joshua", "lancedb", "rag", "memory", "autonomous-agents", "harness-agnostic"]
+dependencies = []
+
+[project.optional-dependencies]
+rag = ["aim-joshua"]
+server = ["fastapi>=0.110", "uvicorn>=0.29", "httpx>=0.27"]
+
+[project.scripts]
+aim-vessel = "vessel.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/BrianV1981/aim-vessel"
+Repository = "https://github.com/BrianV1981/aim-vessel"
+Flagship = "https://github.com/BrianV1981/aim-joshua"
+Ecosystem = "https://github.com/BrianV1981/aim-ecosystem"
+
+[tool.setuptools.packages.find]
+include = ["vessel*"]
