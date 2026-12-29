@@ -7,7 +7,7 @@ name = "aim-vessel"
 version = "0.1.0"
 description = "J.O.S.H.U.A. Vessel — Autopilot, harness-agnostic agent runtime with automatic 300k/500k Baton-Relay, auto memory-wiki, and Two-Tier safety guardrails."
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 requires-python = ">=3.10"
 authors = [{ name = "Brian Vasquez" }]
 keywords = ["ai-agents", "joshua", "lancedb", "rag", "memory", "autonomous-agents", "harness-agnostic"]

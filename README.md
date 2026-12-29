@@ -1,6 +1,6 @@
 # J.O.S.H.U.A. Vessel (`aim-vessel`)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-00FFA3.svg?style=flat-square&labelColor=050505)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-00FFA3.svg?style=flat-square&labelColor=050505)](LICENSE)
 [![Version](https://img.shields.io/badge/Release-v0.1.0-00FFA3.svg?style=flat-square&labelColor=050505)](CHANGELOG.md)
 [![Flagship OS](https://img.shields.io/badge/Flagship_OS-aim--joshua-00B8FF?style=flat-square&labelColor=050505)](https://github.com/BrianV1981/aim-joshua)
 [![A.I.M. Ecosystem](https://img.shields.io/badge/Ecosystem-aim--ecosystem-00B8FF?style=flat-square&labelColor=050505)](https://github.com/BrianV1981/aim-ecosystem)
@@ -168,7 +168,7 @@ See **[docs/TOOLPACK_CONTRACT.md](docs/TOOLPACK_CONTRACT.md)** and **[docs/VESSE
 
 ---
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ☕ **Support the project:** [Buy Me a Coffee](https://buymeacoffee.com/brianv1981)
 
 ---
