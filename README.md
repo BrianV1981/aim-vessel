@@ -1,3 +1,9 @@
+> ⚠️ **DEPRECATED & ARCHIVED (2027-01-01)**: `aim-vessel` has been unified natively into **[J.O.S.H.U.A. (`aim-joshua` v1.11.1+ `--mode vessel`)](https://github.com/BrianV1981/aim-joshua)**.
+>
+> All Autopilot seat features — Option-1A `300k/500k` SQLite WAL Baton-Relay (`conversations.db`), `profile.md` & `memory-wiki/` auto-compounding, Two-Tier `ToolRegistry` & Inbound Email Firewall, `bwrap` sandbox isolation, starter templates (`personal`, `concierge`, `analyst`), and fail-closed `rclone crypt` backups (`./aim seat-backup`) — now ship directly inside **`aim-joshua`** (`install-vessel.sh`, `install-vessel.ps1`, `pip install aim-joshua`, `aim-vessel`). Please direct all installations, issues, and contributions to **[BrianV1981/aim-joshua](https://github.com/BrianV1981/aim-joshua)**.
+
+---
+
 # J.O.S.H.U.A. Vessel (`aim-vessel`)
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-00FFA3.svg?style=flat-square&labelColor=050505)](LICENSE)
